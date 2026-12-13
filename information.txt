@@ -1,0 +1,80 @@
+React is a JavaScript library for building user interfaces. The core idea: split the screen into small, independent pieces. Each piece is a component. You write it once and reuse it as many times as you want, with different data.
+
+In a shop app, the product card is one component. Three products means using that same component three times, not writing the code three times.
+
+React Native is the same idea. It just produces real phone views instead of HTML.
+
+A component is a plain JavaScript function that returns JSX. JSX describes what should appear on the screen.
+
+JSX looks like HTML but is written inside JavaScript. Behind the scenes it is converted into function calls. Its rules:
+
+
+// lesson 1: structure of code infoRow
+
+// function Greeting({name, role}) {
+//   return(
+//     <View style = {styles.box}>
+//       <Text style = {styles.name}> hello, {name}</Text>  
+//       <Text style = {styles.role}> {role}</Text>
+//     </View>
+//   );
+// }
+// {name} is props value
+
+// export default function App(){
+//   return(
+//     <View style = { styles.container }>
+//       <Greeting name = "sadra" role = "React-native"/>
+//       <Greeting name = "yashar" role = " next-js "/>
+//       <Greeting name = "mobin" role = "network plus" />
+
+//       </View>
+//   );
+// }
+
+
+// const styles = StyleSheet.create({
+//   container: {
+//     flex: 1, // 
+//     justifyContent: "center", // horizontally
+//     alignItems: "center", // vertical
+//     backgroundColor: "#f2f4f8",
+//   },
+//   box: {
+//     width: 250,
+//     backgroundColor: "#02cfb7",
+//     padding: 18,
+//     borderRadius: 12,
+//     marginBottom: 12, // distance between box
+//   },
+//   name: {
+//     fontSize: 25,
+//     fontWeight: "800",
+//   },
+//   role: {
+//     fontSize: 14,
+//     color: "#001950",
+//     marginTop: 4,
+//   },
+// });
+
+// lesson 2: separate file, images, and building ProfileCard
+
+// تک‌خطی / Single line	// text	بیرون از JSX / Outside JSX
+// چندخطی / Multi-line	/* text */	بیرون از JSX / Outside JSX
+// داخل JSX / Inside JSX	{/* text */}	بین المان‌ها / Between elements
+
+// So far everything lived in App.js. As the app grows, one file becomes hundreds of lines. Rule: one component per file. Files go in the components/ folder. You send a component out of a file with export and receive it in another file with import. These are the same modules you learned in JavaScript.
+// export default ProfileCard;
+// import ProfileCard from "./components/ProfileCard";
+
+// export const helper = () => {};
+// import { helper } from "./helpers";
+// export default: only one per file, imported without braces under any name. Named export: several allowed, imported with braces and the exact name. We use default for components.
+
+// A relative path. ./ means "start from this file's folder". From App.js you reach ./components/ProfileCard. From inside components/, ../ goes one level up. You do not need to write the .js extension
+
+// image component
+{/* <Image source={{ uri: "https://example.com/photo.jpg" }} style={{ width: 96, height: 96 }} /> */} // two {{}} mean js in jsx  remote
+{/* <Image source={require("./assets/icon.png")} style={{ width: 96, height: 96 }} /> */}  // local
+
