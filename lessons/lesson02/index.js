@@ -10,13 +10,13 @@ export default function Lesson02() {
         name="Sadra Amirkhizi"
         role="Computer Engineering Student"
         avatar="https://i.pravatar.cc/150?img=12"
-        followers={120}
+        followers={3333}
         online={true}
       />
       <ProfileCard
-        name="Sara Karimi"
+        name="ardes"
         role="UI Designer"
-        avatar="https://i.pravatar.cc/150?img=47"
+        avatar="https://i.pravatar.cc/150?img=77"
         followers={860}
         online={false}
       />

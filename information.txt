@@ -78,3 +78,8 @@ JSX looks like HTML but is written inside JavaScript. Behind the scenes it is co
 {/* <Image source={{ uri: "https://example.com/photo.jpg" }} style={{ width: 96, height: 96 }} /> */} // two {{}} mean js in jsx  remote
 {/* <Image source={require("./assets/icon.png")} style={{ width: 96, height: 96 }} /> */}  // local
 
+
+useState: it keeps the value between runs of the function and notifies React on change.
+const [count, setCount] = useState(0);
+        like,  setLiked
+
